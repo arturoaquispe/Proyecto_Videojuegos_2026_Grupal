@@ -1,7 +1,10 @@
+renpy.geometry renpy.texture
 renpy.dissolve renpy.geometry
+=======
 renpy.texture
 renpy.geometry renpy.solid
 renpy.dissolve renpy.dissolve
-renpy.ftl
-renpy.geometry renpy.texture
 renpy.solid
+<<<<<<< HEAD
+>>>>>>> 63715552d3954feb4b226bc8ecd1532ced712567
+renpy.ftl
